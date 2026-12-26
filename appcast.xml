@@ -4,12 +4,12 @@
         <title>Ghostline</title>
         <item>
             <title>2.0</title>
-            <pubDate>Fri, 25 Dec 2026 20:45:06 -0500</pubDate>
-            <sparkle:version>334</sparkle:version>
+            <pubDate>Sat, 26 Dec 2026 13:31:16 -0500</pubDate>
+            <sparkle:version>335</sparkle:version>
             <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/kithosdev/ghostline-releases/releases/download/v2.0-334/Ghostline-2.0.zip" length="96032272" type="application/octet-stream" sparkle:edSignature="P0zGA8oUW/COZRcU1PIvFNIiFQTwGHi7AHt/Nf+3DqIaZ+oIOg/K3NDu2c0D88W8V3fqO8HrbO9qDenY2R3BAA=="/>
+            <enclosure url="https://github.com/kithosdev/ghostline-releases/releases/download/v2.0-335/Ghostline-2.0.zip" length="99350380" type="application/octet-stream" sparkle:edSignature="0uFvKWv3qgkDESoH64idYD0jqVYPaHcaI99QB5ZIkDrhqSmhDJz6sKbYns9AH1TY4vCKSP3Cf5bM8Tvan6f6AQ=="/>
         </item>
     </channel>
 </rss>
